@@ -1,0 +1,921 @@
+{
+  "version": 1,
+  "updatedAt": 1795669275675,
+  "brand": {
+    "name": "Boyzz Adda",
+    "tagline": "Your Style. Your Rules."
+  },
+  "announcement": {
+    "enabled": true,
+    "text": "Fresh drops every week. Visit the store or DM us on WhatsApp to grab yours."
+  },
+  "hero": {
+    "eyebrow": "MEN'S FASHION • NEW DROP",
+    "line1": "Own your",
+    "line2": "Everyday style.",
+    "sub": "Fresh fits. Better combos. Affordable prices.",
+    "cta": {
+      "label": "Shop the collection",
+      "link": "/shop"
+    },
+    "strip": [
+      "Men's Fashion",
+      "Style without limits"
+    ],
+    "posters": [
+      "demo:tee:black:scribble",
+      "demo:shirt:cream",
+      "demo:hoodie:black:dream"
+    ],
+    "background": ""
+  },
+  "marquee": [
+    "Fresh fits",
+    "Better combos",
+    "No limits",
+    "Affordable prices",
+    "Gen-Z approved",
+    "Own your style"
+  ],
+  "statement": "We don't follow trends. We drop them.",
+  "combo": {
+    "title": "Combo Zone",
+    "sub": "More Style. Less Price.",
+    "cta": "Grab combos",
+    "link": "/c/combo-offers",
+    "image": "demo:combo:black:scribble"
+  },
+  "stats": [
+    {
+      "value": 24,
+      "suffix": "+",
+      "label": "Styles in store"
+    },
+    {
+      "value": 6,
+      "suffix": "",
+      "label": "Categories"
+    },
+    {
+      "value": 10,
+      "suffix": "K+",
+      "label": "Fits sold"
+    },
+    {
+      "value": 100,
+      "suffix": "%",
+      "label": "Gen-Z approved"
+    }
+  ],
+  "banner": {
+    "title": "Style without limits",
+    "sub": "Join the Boyzz Adda movement.",
+    "cta": "Explore now",
+    "link": "/shop",
+    "image": ""
+  },
+  "categories": [
+    {
+      "id": "c1",
+      "slug": "combo-offers",
+      "name": "Combo Offers",
+      "tagline": "Best Value Deals",
+      "image": "demo:combo:black:scribble",
+      "order": 1,
+      "visible": true
+    },
+    {
+      "id": "c2",
+      "slug": "t-shirts",
+      "name": "T-Shirts",
+      "tagline": "Cool & Casual",
+      "image": "demo:tee:black:scribble",
+      "order": 2,
+      "visible": true
+    },
+    {
+      "id": "c3",
+      "slug": "shirts",
+      "name": "Shirts",
+      "tagline": "Smart & Stylish",
+      "image": "demo:shirt:forest:plaid",
+      "order": 3,
+      "visible": true
+    },
+    {
+      "id": "c4",
+      "slug": "hoodies",
+      "name": "Hoodies",
+      "tagline": "Stay Cozy",
+      "image": "demo:hoodie:black",
+      "order": 4,
+      "visible": true
+    },
+    {
+      "id": "c5",
+      "slug": "pants",
+      "name": "Pants",
+      "tagline": "Cargos & More",
+      "image": "demo:pants:olive",
+      "order": 5,
+      "visible": true
+    },
+    {
+      "id": "c6",
+      "slug": "footwear",
+      "name": "Footwear",
+      "tagline": "Step in Style",
+      "image": "demo:shoe:white",
+      "order": 6,
+      "visible": true
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "slug": "oversized-graphic-tee",
+      "name": "Oversized Graphic Tee",
+      "category": "t-shirts",
+      "price": 799,
+      "oldPrice": 999,
+      "desc": "Soft, heavy-weight cotton with a relaxed oversized fit. Pre-shrunk, colour-fast print. Made for everyday wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#181818"
+        },
+        {
+          "name": "White",
+          "hex": "#ececec"
+        }
+      ],
+      "images": [
+        "demo:tee:black:scribble",
+        "demo:tee:white:scribble"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": true,
+        "newArrival": true
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1795582875675
+    },
+    {
+      "id": "p2",
+      "slug": "boyzz-logo-tee",
+      "name": "Boyzz Logo Tee",
+      "category": "t-shirts",
+      "price": 599,
+      "oldPrice": 799,
+      "desc": "Soft, heavy-weight cotton with a relaxed oversized fit. Pre-shrunk, colour-fast print. Made for everyday wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#ececec"
+        },
+        {
+          "name": "Black",
+          "hex": "#181818"
+        }
+      ],
+      "images": [
+        "demo:tee:white:boyzz",
+        "demo:tee:black:boyzz"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": true
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1795496475675
+    },
+    {
+      "id": "p3",
+      "slug": "los-angeles-tee",
+      "name": "Los Angeles Tee",
+      "category": "t-shirts",
+      "price": 699,
+      "oldPrice": 899,
+      "desc": "Soft, heavy-weight cotton with a relaxed oversized fit. Pre-shrunk, colour-fast print. Made for everyday wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:tee:white:text=LOS ANGELES"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": true
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1795410075675
+    },
+    {
+      "id": "p4",
+      "slug": "acid-grey-tee",
+      "name": "Acid Grey Tee",
+      "category": "t-shirts",
+      "price": 749,
+      "oldPrice": 949,
+      "desc": "Soft, heavy-weight cotton with a relaxed oversized fit. Pre-shrunk, colour-fast print. Made for everyday wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:tee:grey:scribble"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794632475675
+    },
+    {
+      "id": "p5",
+      "slug": "drop-shoulder-tee",
+      "name": "Drop Shoulder Tee",
+      "category": "t-shirts",
+      "price": 649,
+      "oldPrice": 849,
+      "desc": "Soft, heavy-weight cotton with a relaxed oversized fit. Pre-shrunk, colour-fast print. Made for everyday wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:tee:olive:boyzz"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794459675675
+    },
+    {
+      "id": "p6",
+      "slug": "casual-linen-shirt",
+      "name": "Casual Linen Shirt",
+      "category": "shirts",
+      "price": 849,
+      "oldPrice": 999,
+      "desc": "Smart yet relaxed. Breathable fabric, clean stitching and a fit that works with sneakers or sandals.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Cream",
+          "hex": "#e4d9c0"
+        },
+        {
+          "name": "Sand",
+          "hex": "#c9b48a"
+        }
+      ],
+      "images": [
+        "demo:shirt:cream"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": true,
+        "newArrival": true
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1795323675675
+    },
+    {
+      "id": "p7",
+      "slug": "checked-flannel-shirt",
+      "name": "Checked Flannel Shirt",
+      "category": "shirts",
+      "price": 999,
+      "oldPrice": 1299,
+      "desc": "Smart yet relaxed. Breathable fabric, clean stitching and a fit that works with sneakers or sandals.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:shirt:blue:plaid"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": true
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1795237275675
+    },
+    {
+      "id": "p8",
+      "slug": "forest-check-shirt",
+      "name": "Forest Check Shirt",
+      "category": "shirts",
+      "price": 949,
+      "oldPrice": 1199,
+      "desc": "Smart yet relaxed. Breathable fabric, clean stitching and a fit that works with sneakers or sandals.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:shirt:forest:plaid"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794373275675
+    },
+    {
+      "id": "p9",
+      "slug": "cuban-collar-shirt",
+      "name": "Cuban Collar Shirt",
+      "category": "shirts",
+      "price": 899,
+      "oldPrice": 1099,
+      "desc": "Smart yet relaxed. Breathable fabric, clean stitching and a fit that works with sneakers or sandals.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:shirt:black"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794286875675
+    },
+    {
+      "id": "p10",
+      "slug": "streetwear-hoodie",
+      "name": "Streetwear Hoodie",
+      "category": "hoodies",
+      "price": 1199,
+      "oldPrice": 1599,
+      "desc": "Thick fleece inside, boxy streetwear fit, ribbed cuffs and hem. Stay cozy without losing the vibe.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#181818"
+        },
+        {
+          "name": "Cream",
+          "hex": "#e4d9c0"
+        },
+        {
+          "name": "Maroon",
+          "hex": "#6b1f2a"
+        }
+      ],
+      "images": [
+        "demo:hoodie:black"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": true,
+        "newArrival": true
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1795150875675
+    },
+    {
+      "id": "p11",
+      "slug": "dream-big-hoodie",
+      "name": "Dream Big Hoodie",
+      "category": "hoodies",
+      "price": 1249,
+      "oldPrice": 1599,
+      "desc": "Thick fleece inside, boxy streetwear fit, ribbed cuffs and hem. Stay cozy without losing the vibe.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:hoodie:black:dream"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794200475675
+    },
+    {
+      "id": "p12",
+      "slug": "cream-pullover-hoodie",
+      "name": "Cream Pullover Hoodie",
+      "category": "hoodies",
+      "price": 1299,
+      "oldPrice": 1699,
+      "desc": "Thick fleece inside, boxy streetwear fit, ribbed cuffs and hem. Stay cozy without losing the vibe.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:hoodie:cream"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": true
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1795064475675
+    },
+    {
+      "id": "p13",
+      "slug": "maroon-hoodie",
+      "name": "Maroon Hoodie",
+      "category": "hoodies",
+      "price": 1149,
+      "oldPrice": 1499,
+      "desc": "Thick fleece inside, boxy streetwear fit, ribbed cuffs and hem. Stay cozy without losing the vibe.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:hoodie:maroon"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": true
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794978075675
+    },
+    {
+      "id": "p14",
+      "slug": "cargo-pants",
+      "name": "Cargo Pants",
+      "category": "pants",
+      "price": 999,
+      "oldPrice": 1249,
+      "desc": "Relaxed fit with durable fabric and roomy pockets. Pair with a tee or hoodie for an instant fit.",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        {
+          "name": "Olive",
+          "hex": "#515d3a"
+        },
+        {
+          "name": "Khaki",
+          "hex": "#b29c6c"
+        }
+      ],
+      "images": [
+        "demo:pants:olive"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": true,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794891675675
+    },
+    {
+      "id": "p15",
+      "slug": "baggy-denim",
+      "name": "Baggy Denim",
+      "category": "pants",
+      "price": 1099,
+      "oldPrice": 1399,
+      "desc": "Relaxed fit with durable fabric and roomy pockets. Pair with a tee or hoodie for an instant fit.",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [],
+      "images": [
+        "demo:pants:denim"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794114075675
+    },
+    {
+      "id": "p16",
+      "slug": "street-joggers",
+      "name": "Street Joggers",
+      "category": "pants",
+      "price": 799,
+      "oldPrice": 999,
+      "desc": "Relaxed fit with durable fabric and roomy pockets. Pair with a tee or hoodie for an instant fit.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:pants:black"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794027675675
+    },
+    {
+      "id": "p17",
+      "slug": "khaki-cargo-shorts",
+      "name": "Khaki Cargo Shorts",
+      "category": "pants",
+      "price": 699,
+      "oldPrice": 899,
+      "desc": "Relaxed fit with durable fabric and roomy pockets. Pair with a tee or hoodie for an instant fit.",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "colors": [],
+      "images": [
+        "demo:pants:khaki"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1793941275675
+    },
+    {
+      "id": "p18",
+      "slug": "chunky-sneakers",
+      "name": "Chunky Sneakers",
+      "category": "footwear",
+      "price": 1799,
+      "oldPrice": 2299,
+      "desc": "Chunky cushioned sole, lightweight upper and all-day comfort. Step out in style.",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [],
+      "images": [
+        "demo:shoe:black"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794805275675
+    },
+    {
+      "id": "p19",
+      "slug": "retro-runner",
+      "name": "Retro Runner",
+      "category": "footwear",
+      "price": 1999,
+      "oldPrice": 2499,
+      "desc": "Chunky cushioned sole, lightweight upper and all-day comfort. Step out in style.",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [],
+      "images": [
+        "demo:shoe:grey"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1793854875675
+    },
+    {
+      "id": "p20",
+      "slug": "everyday-slides",
+      "name": "Everyday Slides",
+      "category": "footwear",
+      "price": 499,
+      "oldPrice": 699,
+      "desc": "Chunky cushioned sole, lightweight upper and all-day comfort. Step out in style.",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "colors": [],
+      "images": [
+        "demo:shoe:navy"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1793768475675
+    },
+    {
+      "id": "p21",
+      "slug": "tee-cargo-combo",
+      "name": "Tee + Cargo Combo",
+      "category": "combo-offers",
+      "price": 1599,
+      "oldPrice": 1999,
+      "desc": "Two-piece or multi-pack combo picked to look good together, at a better price than buying separately.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:combo:black:scribble"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": true
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1794718875675
+    },
+    {
+      "id": "p22",
+      "slug": "hoodie-joggers-combo",
+      "name": "Hoodie + Joggers Combo",
+      "category": "combo-offers",
+      "price": 1899,
+      "oldPrice": 2399,
+      "desc": "Two-piece or multi-pack combo picked to look good together, at a better price than buying separately.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:combo:maroon"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1793682075675
+    },
+    {
+      "id": "p23",
+      "slug": "3-tee-pack",
+      "name": "3 Tee Pack",
+      "category": "combo-offers",
+      "price": 1499,
+      "oldPrice": 2099,
+      "desc": "Two-piece or multi-pack combo picked to look good together, at a better price than buying separately.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:combo:white:boyzz"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1793595675675
+    },
+    {
+      "id": "p24",
+      "slug": "shirt-pants-combo",
+      "name": "Shirt + Pants Combo",
+      "category": "combo-offers",
+      "price": 1699,
+      "oldPrice": 2199,
+      "desc": "Two-piece or multi-pack combo picked to look good together, at a better price than buying separately.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [],
+      "images": [
+        "demo:combo:cream"
+      ],
+      "tags": [],
+      "flags": {
+        "trending": false,
+        "newArrival": false
+      },
+      "badge": "",
+      "visible": true,
+      "createdAt": 1793509275675
+    }
+  ],
+  "about": {
+    "title": "Built for the ones who do it their way.",
+    "story": [
+      "Boyzz Adda started with a simple idea: great street style should not cost a fortune. We pick fits that look good, feel good and stay easy on the pocket.",
+      "From oversized tees and cargos to hoodies, shirts and sneakers, every piece is chosen for the Gen-Z crowd that wants to stand out without trying too hard.",
+      "Walk in, try it on, and walk out with a fit you actually love. That is the Boyzz Adda way."
+    ],
+    "values": [
+      {
+        "title": "Affordable. Always.",
+        "text": "Honest prices and real combo deals."
+      },
+      {
+        "title": "Fresh drops",
+        "text": "New styles landing every week."
+      },
+      {
+        "title": "Made for Gen-Z",
+        "text": "Fits and cuts that match the way you dress."
+      }
+    ],
+    "image": ""
+  },
+  "faqs": [
+    {
+      "q": "Is this an online store?",
+      "a": "This website shows our collection. To buy, visit the store or message us on WhatsApp and we will help you out."
+    },
+    {
+      "q": "How do I know the price of a product?",
+      "a": "The price shown is the store price. Tap \"Enquire on WhatsApp\" on any product for the latest price and sizes."
+    },
+    {
+      "q": "Do you have my size?",
+      "a": "Most styles come from S to XL, pants from 28 to 36 and shoes from 6 to 11. Message us if you need something specific."
+    },
+    {
+      "q": "How often do you add new styles?",
+      "a": "Every week. Check New Arrivals and follow us on Instagram for drops."
+    }
+  ],
+  "contact": {
+    "phone": "+91 90000 00000",
+    "whatsapp": "919000000000",
+    "email": "hello@boyzzadda.in",
+    "address": "Boyzz Adda, Main Road, Your City, India",
+    "hours": "Mon–Sun, 10:00 AM – 9:00 PM",
+    "map": ""
+  },
+  "social": {
+    "instagram": "https://instagram.com/",
+    "youtube": "https://youtube.com/",
+    "whatsapp": "",
+    "snapchat": ""
+  },
+  "footer": {
+    "blurb": "Your Style. Your Rules.",
+    "subscribeText": "Get drops first",
+    "subscribeButton": "Join on WhatsApp"
+  },
+  "pages": [
+    {
+      "slug": "privacy",
+      "title": "Privacy Policy",
+      "body": [
+        "This website is a showcase of Boyzz Adda products. We do not sell online and we do not collect payments or accounts here.",
+        "If you message us on WhatsApp, call or email, we only use your details to reply to you.",
+        "Your saved items (hearts) are stored only in your own browser and never sent to us."
+      ]
+    },
+    {
+      "slug": "terms",
+      "title": "Terms & Conditions",
+      "body": [
+        "Product photos, prices and availability on this website are for display and may change without notice.",
+        "Please confirm the latest price and stock with the store before visiting.",
+        "All brand names, logos and images belong to their respective owners."
+      ]
+    }
+  ]
+}
